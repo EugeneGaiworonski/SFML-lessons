@@ -1,0 +1,7 @@
+lesson*
+!*.cpp
+!*.hpp
+!*.h
+!lessons.txt
+*.o
+.vscode/
