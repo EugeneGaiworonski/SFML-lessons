@@ -2,7 +2,7 @@ CXX = g++
 CXXFLAGS = -std=c++17 -Wall
 LDFLAGS = -lsfml-graphics -lsfml-window -lsfml-system
 
-TARGET = lesson4
+TARGET = lesson5
 
 all: $(TARGET)
 
