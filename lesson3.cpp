@@ -5,7 +5,7 @@
 
 #include <SFML/Graphics.hpp>
 
-int main () {
+int main() {
     sf::RenderWindow win (sf::VideoMode({800,600}), L"ARCANOID", sf::Style::Default);
     win.setFramerateLimit(60);
     sf::Clock clock;
@@ -28,7 +28,7 @@ int main () {
             }
         }
         // Отрисовка - обязательна
-        win.clear(sf::Color::Black); //amber
+        win.clear(sf::Color::Black); 
         ball.move(velocity * dt);
         
         coord = ball.getPosition();
