@@ -1,4 +1,4 @@
-# План обучения SFML 3.0: 10 практических уроков (без готового кода)
+# План обучения SFML 3.0: 10 уроков
 
 **Шпаргалка по компиляции в Ubuntu / WSL:**
 `g++ -std=c++17 main.cpp -o app -lsfml-graphics -lsfml-window -lsfml-system && ./app`
