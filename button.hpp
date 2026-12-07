@@ -1,5 +1,5 @@
 /**
- * @file Button.hpp
+ * @file button.hpp
  * @brief UI-компонент кнопки для SFML 3.0
  */
 #pragma once
@@ -8,7 +8,8 @@
 
 namespace ui {
     constexpr sf::Color btnNormalColor = sf::Color(240,240,240);
-    constexpr sf::Color btnHoverColor = sf::Color(255,255,255);
+    constexpr sf::Color btnHoverColor = sf::Color(170,170,170);
+    constexpr unsigned fontSize = 48;
 
     class Button {
         private:
