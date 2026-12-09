@@ -34,6 +34,7 @@
     }
     
     void Button::setText(const std::string& text) {
+      if (text.empty()) return;
       label.setString(text);
       sf::FloatRect bounds = label.getLocalBounds();
       label.setOrigin({ bounds.position.x + bounds.size.x / 2.f, bounds.position.y + bounds.size.y / 2.f });
