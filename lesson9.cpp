@@ -60,9 +60,10 @@ int main() {
 
 	auto inputSymbol = [&](char ch) {
 		// Если ch >= '0' && ch <= '9': если currentText == "0", заменяем его на std::string(1, ch), иначе дописываем currentText += ch (пока длина < 12)
-		if ((ch >= '0') && (ch <= '9')) 
+		if ((ch >= '0') && (ch <= '9')) {
 			if (currentText == "0") currentText = std::string(1, ch); 
 			else if (currentText.length() < 12) currentText += ch;
+		}
 		// Если ch == '.': если в строке еще нет точки (currentText.find('.') == std::string::npos), дописываем currentText += '.'
 		if (ch == '.')
 			if (currentText.find('.') == std::string::npos) currentText += '.';
@@ -100,7 +101,7 @@ int main() {
 							if (!txt.empty()) {
 								if (txt == "C") clearAll();
 								if (txt == "<-") backspace();
-								if ((txt[0] >= '0') && (txt[0] <= '9') || txt[0] == '.') inputSymbol(txt[0]);
+								if (((txt[0] >= '0') && (txt[0] <= '9')) || txt[0] == '.') inputSymbol(txt[0]);
 							}
 						}
 					}
