@@ -97,7 +97,7 @@ int main() {
 								if (txt == "+/-") calc.toggleSign();
 								if (txt == "=") calc.calculate();
 								if ((txt == "+") || (txt == "-") || (txt == "*") || (txt == "/")) calc.selectOperation(txt.at(0));
-								if ((txt.at(0) >= '0') && (txt.at(0) <= '9') || txt.at(0) == '.') calc.inputSymbol(txt.at(0));
+								if (((txt.at(0) >= '0') && (txt.at(0) <= '9')) || txt.at(0) == '.') calc.inputSymbol(txt.at(0));
 							}
 						}
 					}
